@@ -102,7 +102,7 @@ function login() {
 
             localStorage.setItem("currentUser", usersList[i].name);
 
-            loginBtn.setAttribute('href','./home.html')
+            loginBtn.setAttribute('href','./Home.html')
 
             break;
 
