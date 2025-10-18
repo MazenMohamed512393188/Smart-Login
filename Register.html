@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Smart Login">
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="./CSS/all.min.css">
+    <link rel="stylesheet" href="./CSS/style.css">
+    <title>Smart Login</title>
+</head>
+
+<body>
+    <span class="d-none" id="username"></span>
+
+    <div class="container my-5 text-center">
+        <div class="group m-auto w-75 p-5">
+            <h1 class="text-info">Smart Login System</h1>
+            <input id="signupName" oninput="validation(this,'msgName')" class="form-control my-3"
+                placeholder="Enter your name" type="text">
+            <p id="msgName" class="text-danger d-none">Name must be 3-20 letters only</p>
+            <input id="signupEmail" oninput="validation(this,'msgEmail')" class="form-control my-3"
+                placeholder="Enter your email" type="email">
+            <p id="msgEmail" class="text-danger d-none">Enter a valid email</p>
+            <input id="signupPassword" oninput="validation(this,'msgPassword')" class="form-control my-3"
+                placeholder="Enter password" type="password">
+            <p id="msgPassword" class="text-danger d-none">Password: 8+ chars, letters & numbers</p>
+            <p id="exist" class="d-none">
+                <span class="text-danger">Email already exists</span>
+            </p>
+            <span class="text-danger m-3" id="inputsNone">All inputs are required</span>
+            <p id="incorrect" class="d-none">
+                <span class="text-danger">Incorrect email or password</span>
+            </p>
+            <a id="signupBtn" class="signUp"><button onclick=" signUp()" class="btn btn-outline-info w-100 my-3">Sign Up</button></a>
+            <p class="text-white">You have an account? <a class="text-white" href="./index.html">Signin</a></p>
+        </div>
+    </div>
+    <script src="./JS/index.js"></script>
+    <script src="./JS/all.min.js"></script>
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

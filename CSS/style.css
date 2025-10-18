@@ -1,0 +1,11 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background-color: #24353f;
+  overflow-y: hidden;
+}
+.group {
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1) !important;
+}
